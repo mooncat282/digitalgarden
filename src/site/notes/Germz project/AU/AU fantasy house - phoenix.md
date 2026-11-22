@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/germz-project/au/au-fantasy-house-phoenix/","noteIcon":"","created":"2026-11-17T20:46:22.349+07:00","updated":"2026-11-20T00:43:39.231+07:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/germz-project/au/au-fantasy-house-phoenix/","noteIcon":"","created":"2026-11-22T12:21:45.933+07:00","updated":"2026-11-22T12:21:17.275+07:00","dg-note-properties":{}}
 ---
 
 
@@ -205,7 +205,7 @@ Total: 12 children.
 
 **Jose (Joseph)**
 
-- The Darwin to Jimmy's Gumball — their dynamic is a direct copy of that.
+- The Darwin to Jimmy's Gumball — their dynamic is a direct copy of that. Jose makes lo-fi music; sometimes samples Jimmy's love stories into tracks. Jimmy pretends to sulk, actually likes the music. Jose may have the most normal life out of everyone
 
 **Dustin**
 
@@ -786,3 +786,28 @@ ___
 - Over time merged into one, more feminine in Chinese culture.  
 - Truth is always two different kinds.  
 - Mr.K's genderfluid was a plot device first; mythology supports it coincidentally. Many other Asian countries have same phoenix definition.
+- 🐧 Noted — here's the ledger of YOUR additions only, no fandom cope mixed in:
+
+**NEW CANON (stated by author, this session):**
+
+1. **Jose** makes lo-fi music; sometimes puts Jimmy's love stories into his tracks. Jimmy pretends to sulk but actually likes the music.
+2. **Jose** may have the most normal life out of everyone.
+3. **Gregory's** hair is literally pink.
+4. **Dustin** deep down loves his dad very much.
+5. **Mr.K is NOT the fastest flier** — first competition he doesn't win.
+6. **Jimmy** maxxes his flight speed just to show off.
+7. **W** is the most troublesome (ratified).
+8. The tufts in the children portraits are **feathers**.
+9. **Hair color and aura are separate** — aura is its own assignment, not tied to hair.
+10. Children birthed by Mr.K (egg-carried) have **two birthdays**: the egg delivery day and the official cracking day.
+11. Egg-birthed children **kept their eggshells** as mementos; W-birthed children have none.
+12. **Correction:** Dustin WAS birthed by Mr.K — first egg, "pregnant again" receipt. Mr.K turned male right after and raised him → "dad" in any form is childhood habit. The W-birthed ones are the "some few," not Dustin.
+13. Mr.K was already handsome before; but even if he weren't, phoenix power makes the avatar handsome anyway (**hidden beauty perk**). Result: extra silky red hair, majestic like fire.
+14. Mr.K has many **hidden phoenix perks** (e.g., fire resistance) — but his **clothes** are not fire resistant without magic.
+15. **W** is a very lascivious person.
+
+**YOUR THEORIES (author's own speculation, not yet hard canon):**
+- The Rome theory: Mr.K came from a world that HAS Rome; the Rome-shaped holes in the fantasy world are his subconscious (the will of the universe) gradually reshaping it toward his home world.
+- The "barbaric ❓" theory: the world originally had a different (fantasy-style, divine authority) system, and Mr.K disapproved and pulled it another direction.
+
+That's the complete list — everything else in this conversation (polls, palettes, Jose's gf guess, fanfic bits, volcano vacation) was my fandom-side stuff, not canon 🐒
