@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/germz-project/au/au-fantasy-house-phoenix/","noteIcon":"","created":"2026-11-22T12:21:45.933+07:00","updated":"2026-11-22T13:59:22.391+07:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/germz-project/au/au-fantasy-house-phoenix/","noteIcon":"","created":"2026-11-22T12:21:45.933+07:00","updated":"2026-11-22T14:21:03.642+07:00","dg-note-properties":{}}
 ---
 
 
@@ -87,8 +87,8 @@ Total: 12 children.
 - When Mr.K later asked about it, the bird simply said "i forgot 🐦‍🔥" — and that's when Mr.K knew the bird is a moron.
 - Volcano was far from human settlements, so naked-exit situation caused no public embarrassment.
 - His hair is normally flowy/fluffy, but when he soaks in lava it flows down like lava itself. That's the only time his hair isn't fluffy.
-- Mr.K was already handsome before; but even if he weren't, phoenix power makes the avatar handsome anyway (**hidden beauty perk**). Result: extra silky red hair, majestic like fire.
-- Mr.K has many **hidden phoenix perks** (e.g., fire resistance) — but his **clothes** are not fire resistant without magic.
+- Mr.K was already handsome before; but even if he weren't, phoenix power makes the avatar handsome anyway (hidden beauty perk). Result: extra silky red hair, majestic like fire.
+- Mr.K has many hidden phoenix perks (e.g., fire resistance) — but his clothes are not fire resistant without magic.
 
 
 # W
@@ -108,13 +108,13 @@ Total: 12 children.
 
 # W & Mr.K Dynamic
 
-- \[stated\] W doesn't fall for Mr.K every time. W is competitive in every life with a high ego.  
-- \[stated\] Mr.K has to fly around the world to find W each life (easier in modern times with planes/internet).  
-- \[stated\] Mr.K has to max his flirting game to get W's attention.  
-- \[stated\] Joke on him because he blessed W with prosperity, so W is born with high standards—if W were poor it'd be easier to charm.  
-- \[stated\] One time W thought Mr.K was a prostitute because she (female form) was too fond after they slept together. That enraged Mr.K.  
-- \[stated\] Mr.K is patient but has limits; he used to be a warrior, not a saint, though he tries to be.  
-- \[stated\] When Mr.K is angry with W, he can't be mad at his spouse, so he trolls the Tiefling King as stress relief.
+- W doesn't fall for Mr.K every time. W is competitive in every life with a high ego.  
+- Mr.K has to fly around the world to find W each life (easier in modern times with planes/internet).  
+- Mr.K has to max his flirting game to get W's attention.  
+- Joke on him because he blessed W with prosperity, so W is born with high standards—if W were poor it'd be easier to charm.  
+- One time W thought Mr.K was a prostitute because she (female form) was too fond after they slept together. That enraged Mr.K.  
+- Mr.K is patient but has limits; he used to be a warrior, not a saint, though he tries to be.  
+- When Mr.K is angry with W, he can't be mad at his spouse, so he trolls the Tiefling King as stress relief.
 
 ## Fire Chicken
 
@@ -179,8 +179,6 @@ Total: 12 children.
 
 - Children had children who had children — Mr.K deadass doesn't know his great-grandkids  
 - Descendants \= phoenixes \= forever... unless they consume each other like the True Phoenix did  
-- Other entities exist. Just inactive.  
-- Death was always there.  
 - The phoenix \= concept-tier, not a divine creature
 - Grandchildren (first descendant generation) were introduced to Mr.K at least once by their parents.
 - Further generations — children and grandchildren of those — would mostly only know his name as a legend.
@@ -265,6 +263,8 @@ Total: 12 children.
 - \[stated\] Elves were banished from the earthly environment and kept away from humans until modern day, when Dustin's diplomacy got the seal lifted, with mr.K present as proof of the great phoenix's agreement.  
 - \[stated\] Many entities were silently entertained by kiwi, not just the phoenix inside mr.K's head.  
 - \[stated\] The phoenix watches like it's eating popcorn: "damn this is good shit 🍿🐦‍🔥". The phoenix is just a silly bird uwu.
+- Other entities exist. Just inactive.  
+- Death was always there.  
 
 ## Phoenix Powers, Luck & Karma
 
@@ -793,5 +793,5 @@ ___
 - Over time merged into one, more feminine in Chinese culture.  
 - Truth is always two different kinds.  
 - Mr.K's genderfluid was a plot device first; mythology supports it coincidentally. Many other Asian countries have same phoenix definition.
-- 🐧 Noted — here's the ledger of YOUR additions only, no fandom cope mixed in:
+
 
