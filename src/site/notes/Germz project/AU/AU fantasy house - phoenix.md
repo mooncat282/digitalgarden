@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/germz-project/au/au-fantasy-house-phoenix/","noteIcon":"","created":"2026-11-22T12:21:45.933+07:00","updated":"2026-11-22T12:21:17.275+07:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/germz-project/au/au-fantasy-house-phoenix/","noteIcon":"","created":"2026-11-22T12:21:45.933+07:00","updated":"2026-11-22T13:59:22.391+07:00","dg-note-properties":{}}
 ---
 
 
@@ -45,7 +45,7 @@ Total: 12 children.
 - \[stated\] Normal people think mr.K is the phoenix and call him "the great phoenix", partly because his eldest son Dustin is called the phoenix. Everyone knows the great phoenix is genderfluid.  
 - \[stated\] Outside of always finding W, Mr.K is not predictable at all.  
 - Mr.K is a factory dad joke and has many "old people" hobbies, like fishing.  
-- Mr.K's fastest speed is Mach 3\.  
+- Mr.K's fastest speed is Mach 3\.  (Mr.K is NOT the fastest flier)
 - Mr.K is a Disney princess type: he talks to animals and does small magic tricks.
 
 ![portrait k-glazed-intensity-15-V1.png](/img/user/Library/portrait%20k-glazed-intensity-15-V1.png)
@@ -87,6 +87,8 @@ Total: 12 children.
 - When Mr.K later asked about it, the bird simply said "i forgot 🐦‍🔥" — and that's when Mr.K knew the bird is a moron.
 - Volcano was far from human settlements, so naked-exit situation caused no public embarrassment.
 - His hair is normally flowy/fluffy, but when he soaks in lava it flows down like lava itself. That's the only time his hair isn't fluffy.
+- Mr.K was already handsome before; but even if he weren't, phoenix power makes the avatar handsome anyway (**hidden beauty perk**). Result: extra silky red hair, majestic like fire.
+- Mr.K has many **hidden phoenix perks** (e.g., fire resistance) — but his **clothes** are not fire resistant without magic.
 
 
 # W
@@ -95,6 +97,7 @@ Total: 12 children.
 - \[stated\] Can borrow a giant owl secretary from mr.K as the phoenix's spouse, since the owls must obey the phoenix's family.  
 - \[stated\] Curious about elves, and sat beside mr.K at the elf treaty meeting; she calls them beautiful and says so to him.  
 - \[stated\] Does not know the dragons are still alive; mr.K keeps this secret from her.
+- W is a very lascivious person.
 
 ![](/img/user/Library/wa99-protected-intensity-DEFAULT-V2.png)
 ## W's Cooking
@@ -129,12 +132,13 @@ Total: 12 children.
 - \[stated\] Every child of mr.K gets a giant owl secretary now and then, as sworn by an owl ancestor who welcomed the phoenix back a thousand years ago.  
 - \[stated\] Built-in family check-and-balance: the children police each other's morality based on their differing opinions.  
 - Every child has feather in their hair and reddish hair.
+- Children birthed by Mr.K (egg-carried) have **two birthdays**: the egg delivery day and the official cracking day.
+- Egg-birthed children **kept their eggshells** as mementos; W-birthed children have none.
 
 ## Phoenix Children Development
 
 - Mr.K's children usually look like normal humans with red hair when born.  
 - They develop wings, tail, and feathers around puberty.  
-- Dustin had not grown his wings yet at age 7\.
 
 ## Ser Dustin
 
@@ -196,7 +200,7 @@ Total: 12 children.
 
 **Jimmy (Jonathan)**
 
-- A playboy. He wasn't like that from the beginning; after his first love broke his heart, he became like that.
+- A playboy. He wasn't like that from the beginning; after his first love broke his heart, he became like that. He maxxes his flight speed just to show off.
 
 **Ming**
 
@@ -276,13 +280,16 @@ Total: 12 children.
 - At the beginning, the phoenix did NOT represent karma itself.  
 - The phoenix we know consumed its siblings in a circle of fire, ash, and rebirth, over and over, to become the one true phoenix — the strongest, ascending into godhood.  
 - The bird's own casual phrasing of the event would be "i ate them" rather than "consumed."  
-- Before Mr.K came to this world, it was a lot more brutal than it is now.  
-- The True Phoenix already destroyed **Rome as a concept** because it didn't like it ("uwu bird indeed").  
 - The Fenghuang's "welcome presence" comment was already hinting at how dangerous the True Phoenix is — everyone took it as a joke.
 -  Its motto: "with great power comes with no responsibility 🌝"
 - It's the only audience in the front row with full uncensored viewing of everything — the rest of us just crumble. (🐦‍🔥 yummy)
 -  For *those* scenes specifically, it knows to stay silent and eat its popcorn quietly for the best viewing experience.
 - It's actually not that talkative overall — sometimes Mr.K forgets it exists entirely, asks, and it just goes "ehehe im rewatching season 1 🐦‍🔥"
+- Before Mr.K came to this world, it was a lot more brutal than it is now.  
+- The True Phoenix already destroyed **Rome as a concept** because it didn't like it ("uwu bird indeed").  
+
+- The Rome theory: Mr.K came from a world that HAS Rome; the Rome-shaped holes in the fantasy world are his subconscious (the will of the universe) gradually reshaping it toward his home world.
+- The "barbaric ❓" theory: the world originally had a different (fantasy-style, divine authority) system, and Mr.K subconsciously disapproved and pulled it another direction.
 
 ## Maturity & Lifespan
 
@@ -788,26 +795,3 @@ ___
 - Mr.K's genderfluid was a plot device first; mythology supports it coincidentally. Many other Asian countries have same phoenix definition.
 - 🐧 Noted — here's the ledger of YOUR additions only, no fandom cope mixed in:
 
-**NEW CANON (stated by author, this session):**
-
-1. **Jose** makes lo-fi music; sometimes puts Jimmy's love stories into his tracks. Jimmy pretends to sulk but actually likes the music.
-2. **Jose** may have the most normal life out of everyone.
-3. **Gregory's** hair is literally pink.
-4. **Dustin** deep down loves his dad very much.
-5. **Mr.K is NOT the fastest flier** — first competition he doesn't win.
-6. **Jimmy** maxxes his flight speed just to show off.
-7. **W** is the most troublesome (ratified).
-8. The tufts in the children portraits are **feathers**.
-9. **Hair color and aura are separate** — aura is its own assignment, not tied to hair.
-10. Children birthed by Mr.K (egg-carried) have **two birthdays**: the egg delivery day and the official cracking day.
-11. Egg-birthed children **kept their eggshells** as mementos; W-birthed children have none.
-12. **Correction:** Dustin WAS birthed by Mr.K — first egg, "pregnant again" receipt. Mr.K turned male right after and raised him → "dad" in any form is childhood habit. The W-birthed ones are the "some few," not Dustin.
-13. Mr.K was already handsome before; but even if he weren't, phoenix power makes the avatar handsome anyway (**hidden beauty perk**). Result: extra silky red hair, majestic like fire.
-14. Mr.K has many **hidden phoenix perks** (e.g., fire resistance) — but his **clothes** are not fire resistant without magic.
-15. **W** is a very lascivious person.
-
-**YOUR THEORIES (author's own speculation, not yet hard canon):**
-- The Rome theory: Mr.K came from a world that HAS Rome; the Rome-shaped holes in the fantasy world are his subconscious (the will of the universe) gradually reshaping it toward his home world.
-- The "barbaric ❓" theory: the world originally had a different (fantasy-style, divine authority) system, and Mr.K disapproved and pulled it another direction.
-
-That's the complete list — everything else in this conversation (polls, palettes, Jose's gf guess, fanfic bits, volcano vacation) was my fandom-side stuff, not canon 🐒
