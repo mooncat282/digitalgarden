@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/germz-project/au/au-fantasy-house-phoenix/","noteIcon":"","created":"2026-11-22T12:21:45.933+07:00","updated":"2026-11-22T14:21:03.642+07:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/germz-project/au/au-fantasy-house-phoenix/","noteIcon":"","created":"2026-11-24T19:40:19.996+07:00","updated":"2026-11-25T01:14:11.391+07:00","dg-note-properties":{}}
 ---
 
 
@@ -70,10 +70,13 @@ Total: 12 children.
 
 ## Power & Persona
 
-- \[stated\] Power Level: Nothing is more powerful than him in that world. He's literally karma/luck itself, a former warrior-strategist hand-picked by the phoenix for entertainment. If he enters politics, he dominates.  
-- \[stated\] The Trolling: He uses his luck to send endless isekai adventure parties to the Tiefling King's doorstep, pointing them in the right direction just to watch the King scream at him.  
-- \[stated\] The "Normal Guy" Act: He says "I'm just a normal guy 🥺" while being a cosmic final boss. He lets people forget how terrifying he is.  
-- \[stated\] The Prayer Hotline: Other races literally pray to him as a god you can meet in this world.
+- Power Level: Nothing is more powerful than him in that world. He's literally karma/luck itself, a former warrior-strategist hand-picked by the phoenix for entertainment. If he enters politics, he dominates.  
+- The Trolling: He uses his luck to send endless isekai adventure parties to the Tiefling King's doorstep, pointing them in the right direction just to watch the King scream at him.  
+- The "Normal Guy" Act: He says "I'm just a normal guy 🥺" while being a cosmic final boss. He lets people forget how terrifying he is.  
+- The Prayer Hotline: Other races literally pray to him as a god you can meet in this world.
+- Mr.K possesses enormous mana.
+- He doesn’t know how to perform magic properly because magic is very foreign to him.
+- Consequently, he can only perform small magic tricks.
 
 ## Mr.K's Origin
 
@@ -90,6 +93,18 @@ Total: 12 children.
 - Mr.K was already handsome before; but even if he weren't, phoenix power makes the avatar handsome anyway (hidden beauty perk). Result: extra silky red hair, majestic like fire.
 - Mr.K has many hidden phoenix perks (e.g., fire resistance) — but his clothes are not fire resistant without magic.
 
+## Mr.K from an outside perspective
+
+- His random actions can become load-bearing parts of the world a thousand years later.
+- Although the current focus is on his romantic and family side, Mr.K is highly unpredictable to outsiders and has a strong **final-boss aura**.
+- The world can still be affected by him in unseen ways even when he doesn’t actively do anything.
+
+## Fishing
+
+- Mr.K doesn’t keep any fish he catches. He releases them back into the water and continues chilling.
+- He consciously rigs things so the fish don’t come to him too often, allowing him to sit peacefully.
+- He can come up with enlightened quotes while fishing, internally think **“Wow, such a banger,”** and then simply continue fishing.
+- That peaceful state can change very quickly if he suddenly thinks of a new fish soup he could cook.
 
 # W
 
@@ -113,8 +128,12 @@ Total: 12 children.
 - Mr.K has to max his flirting game to get W's attention.  
 - Joke on him because he blessed W with prosperity, so W is born with high standards—if W were poor it'd be easier to charm.  
 - One time W thought Mr.K was a prostitute because she (female form) was too fond after they slept together. That enraged Mr.K.  
-- Mr.K is patient but has limits; he used to be a warrior, not a saint, though he tries to be.  
+- Mr.K is patient but has limits; he used to be a warrior, not a saint, though he tries to be. 
 - When Mr.K is angry with W, he can't be mad at his spouse, so he trolls the Tiefling King as stress relief.
+- Mr.K teases W frequently, but in an adoring manner rather than the more antagonistic way he teases the Tiefling King.
+- He also annoys his children. In fact, everyone he loves has to endure his nonsense; that is simply part of being loved by him.
+- They would nevertheless miss his annoying presence when he wasn’t around.
+- Joke scenario: when everyone asks Mr.K to act omnipotent for once, he responds, **“But I’m cooking 🥺.”**
 
 ## Fire Chicken
 
@@ -134,6 +153,9 @@ Total: 12 children.
 - Every child has feather in their hair and reddish hair.
 - Children birthed by Mr.K (egg-carried) have **two birthdays**: the egg delivery day and the official cracking day.
 - Egg-birthed children **kept their eggshells** as mementos; W-birthed children have none.
+- In each lifetime with W, Dustin comes to check on Mr.K at least once. W and their child knew of Dustin and were introduced to him, even if vaguely.
+- After W passes away, Mr.K brings their child to Hassan's place so Hassan can teach them more about the family and possibly take them to see other siblings.
+- Everyone knew about Dustin and Hassan. Knowing other siblings depends on luck — whether they can find them or not.
 
 ## Phoenix Children Development
 
@@ -291,6 +313,13 @@ Total: 12 children.
 - The Rome theory: Mr.K came from a world that HAS Rome; the Rome-shaped holes in the fantasy world are his subconscious (the will of the universe) gradually reshaping it toward his home world.
 - The "barbaric ❓" theory: the world originally had a different (fantasy-style, divine authority) system, and Mr.K subconsciously disapproved and pulled it another direction.
 
+### True Phoenix — interpretations and theories
+
+- The True Phoenix may be the most untactful party involved.
+- Hypothetically, instead of pursuing love normally, it could simply **“bam”** and make everyone fall in love with it.
+- **Conspiracy theory:** it may already have tried universal adoration, become bored, attempted various schemes, become bored again, and finally decided to yoink a human soul for entertainment.
+- The True Phoenix is **Lovecraft-coded** in its scale, detachment, and treatment of mortal lives as entertainment.
+
 ## Maturity & Lifespan
 
 - \[stated\] Longer-lived races mature slower, but Mr.K doesn't because he used to be human and lives with a human spouse—he doesn't need 50 years to be a teenager despite being immortal.  
@@ -349,6 +378,26 @@ Total: 12 children.
 - A dragon riding on top of a giant turtle is extra funny. 🐒
 - Mr.K finds out about things (the island, the world) simply by flying over the world once per century. Mr.K has a favorite volcano resort. The volcano resort is not a secret from W — he just doesn't bring her because obviously a human can't survive lava. She knows about it.
 
+## Tìeling king
+
+### The Tiefling King’s reincarnations
+
+- The Tiefling King reincarnates much faster than a human soul. He enters another tiefling child born immediately after his death.
+- Consequently, there is little time for others to mourn him. The main indignity is his baby-and-diaper period.
+- Mr.K somehow discovers this and teases him with things like **“Aww, look how cute you are 🥺.”**
+- The Tiefling King cannot initially retaliate properly because he cannot talk yet.
+- The Tiefling King also visits Mr.K during his rebirths and attempts to tease him back. It fails because Mr.K feels no shame about being adorable.
+- An owl probably helps look after Mr.K during these periods. 🦉
+- Mr.K’s motherly instinct can apply to anyone, including the baby Tiefling King.
+- He will sincerely change the King’s diaper, feed him milk, and baby-talk to him in a fully motherly manner—which is even worse for the King.
+- Once the Tiefling King grows up again, Mr.K can return to treating him like his best buddy without difficulty.
+- Mr.K cannot do the same with W: if he takes care of her as a baby, he cannot later regard her as his lover.
+
+### Funeral scenario — hypothetical
+
+- Their friendship is close enough that Mr.K would probably breakdance at the Tiefling King’s funeral.
+- The King would then return in his next life already yelling about Mr.K stealing his condolence flowers.
+
 ## Isekai Protagonists
 
 - Isekai protagonists keep appearing in this world, and they do not come from the same world as each other — multiple source worlds.  
@@ -358,6 +407,15 @@ Total: 12 children.
 # Lifetimes
 
 ## C1: First Life (not chronological in the telling)
+
+### Uncle Owl & The First Life
+
+- In W's first life, there was the old wise owl who swore to serve the phoenix.  
+- The owl didn't have a personal name yet, so Mr.K just called him "Uncle Owl."  
+- Mr.K was flabbergasted when he first came to this world and saw a giant fluffy owl.  
+- He hugged Uncle Owl a lot because he was so soft and fluffy.  
+- Mr.K didn't know that hugging means really close intimacy in bird language.  
+- Uncle Owl just sat there in a short circle, thinking: "Ok, I can get used to this."
 
 ### Hawklanding Bay
 
@@ -385,30 +443,27 @@ Total: 12 children.
 - His advanced plumbing accidentally accelerated the human revolution by at least a decade.  
 - Humans believed the advanced sewer systems were higher knowledge granted by the magical bird race.  
 - The magical birds (including the owls) believed the systems were brilliant human engineering.
+- Mr.K is capable of taking on the medieval sewer renovation, despite how difficult designing an entire system would be.
+- At first, W couldn’t understand why he cared so much about the sewer rather than their political power. He **did** still care about political power; it simply wasn’t as “in your face” in ordinary matters.
+- Mr.K’s justification: **“Better hygiene helps our army stronger, you know.”** W responded with confusion.
+- He couldn’t engineer the entire system by himself because many necessary things were missing or hadn’t been invented yet. He therefore had W experiment with magic to help.
+- W wasn’t wearing a hat, and Mr.K felt something was missing. He made W an **enormous pointed magician’s hat**—🧙, not 🎩.
+- W was technically male because of the curse at the time. W’s reaction to the hat was essentially: **“??? Okay, this looks cute though 😤.”**
+- Beneath the curse, W was still a girl and wanted to feel pretty. She could no longer wear dresses because gender norms were too strict, even for a noble.
+- Mr.K understood this and often gave W cute, feminine things to reassure her that she was still pretty.
 
-### Children, Tieflings & the Elven Banishment
+### Romance and family
 
-- \[stated\] Mr.K returned as male and raised Dustin for a few years until the next reburn, then as female had a lot of sex with W and three children in two years. First life had four children; mr.K learned birth control the hard way.  
-- \[stated\] Tieflings: 8 years into W's first life, mr.K burned half the tieflings during war (casualty of war) and moved them to another region (as mercy). Their king still holds a grudge but is now a frenemy who sometimes hangs out with mr.K like an old buddy.  
-- \[stated\] About 60 years, the elves, once on good terms, planned to use the phoenix's favor to destroy the tieflings and sideline humans. Mr.K banished them from the earthly environment from destroying the tieflings entirely. (Elves were banished from the earthly environment for nearly 1000 years until Dustin opened it for them.)  
-- \[stated\] At the time of the elven banishment, Mr.K was surprised he had enough power to command the environment to change as his will. No one saw it coming except the True Phoenix inside him, who went "ehehe deserves, I like this episode 🍿🐦‍🔥."
+- Mr.K was very expressive about his feelings for W.
+- This stood out because noble marriages were often arranged, and love wasn’t generally considered part of the arrangement.
+- Their children looked at their lovey-dovey parents and experienced the universal childhood reaction: **“Eww.”**
+- They invented the saying **“lovebirds.”**
 
-### Uncle Owl & The First Life
+### Parents' Affection Around Dustin
 
-- In W's first life, there was the old wise owl who swore to serve the phoenix.  
-- The owl didn't have a personal name yet, so Mr.K just called him "Uncle Owl."  
-- Mr.K was flabbergasted when he first came to this world and saw a giant fluffy owl.  
-- He hugged Uncle Owl a lot because he was so soft and fluffy.  
-- Mr.K didn't know that hugging means really close intimacy in bird language.  
-- Uncle Owl just sat there in a short circle, thinking: "Ok, I can get used to this."
-
-### The Tiefling King & The Bird Village
-
-- In W's first life, during the war with the Tieflings, the Tiefling King was already old and couldn't afford to lose more people. So Mr.K let them move to the land near the bird village (where magical birds like owls live).  
-- The Tiefling King isn't immortal, but he has ancient magic to reincarnate with full memory and legacy to return as king (any Tiefling sub-species is fine).  
-- When Mr.K reborned as a baby without memory in the bird village, the young Tiefling King reincarnated there too. They met in the forest. The King remembered Mr.K burning his people, but child Mr.K didn't remember anything and thought they were friends.  
-- They fought. Even though the King was older, he still lost. Mr.K thought they were just having fun. From then on, they became childhood friends who compete in everything.  
-- Later, an elf girl was sent to the bird village for medicine study. The three of them became best friends and troublemakers.
+- Dustin always knew his parents were close and loving, but at least they had some decency around him before (maybe because W want to maintain strict persona in front of Dustin even though they were very lovey-dovey in private).  
+- Now Dustin constantly sees W babying Mr.K at inappropriate times.  
+- Dustin walks in and says "ehem\!" and W says "oh right".
 
 ### Dustin's Childhood & Mr.K's Reburn
 
@@ -424,22 +479,6 @@ Total: 12 children.
 - Very soon after, Mr.K was pregnant again.  
 - Dustin was sad at first when mr.K played with him less; grew more responsible looking at the eggs, helped by strict W.
 
-### Hugs & W's "Other Stuffs"
-
-- Mr.K was a very huggy person and hugged Dustin a lot when they hung out, so Dustin felt normal about it.  
-- When Mr.K turned female, she still liked hugging Dustin.  
-- Dustin was a little embarrassed because he wasn't used to it yet and refused to be hugged, which made Mr.K a bit sad.  
-- W said: "dont worry my love, you can still hug me, i like hugging a lot 🌝 and doing other stuffs."  
-- Dustin actually missed the hugs too; he was just a little confused. He was still a kid and learned to accept it again.
-- W was really enthusiastic when Mr.K turned into a woman.  
-- W thought: "damn my wife was so hot how can i thought of marry another one before, i was so dumb 🐒 look at her 😤"
-
-### Parents' Affection Around Dustin
-
-- Dustin always knew his parents were close and loving, but at least they had some decency around him before (maybe because W want to maintain strict persona in front of Dustin even though they were very lovey-dovey in private).  
-- Now Dustin constantly sees W babying Mr.K at inappropriate times.  
-- Dustin walks in and says "ehem\!" and W says "oh right".
-
 ### Phoenix Clothing & The Dress
 
 - Because they are phoenixes and have wings, their clothes are usually tailored with designed holes or full back display for convenience.  
@@ -452,6 +491,7 @@ Total: 12 children.
 - The servants in their castle thought Mr.K was the most beautiful woman they ever seen (even though he was just their friendly male boss a few months ago).  
 - This sounds so weird; nobody outside their land is gonna believe them.
 - Servants helping their boss wear the dress.  
+
 Mr.K: "does this dress make my boobs looked bigger?"  
 Servants: "indeed, my lady. But yours already big too."  
 Mr.K: "it's so hard to breath 😮‍💨"  
@@ -464,6 +504,41 @@ Servants: "it's how it supposed to wear, my lord, i mean, my lady 🤭"
 
 
 ___
+
+### Hugs & W's "Other Stuffs"
+
+- Mr.K was a very huggy person and hugged Dustin a lot when they hung out, so Dustin felt normal about it.  
+- When Mr.K turned female, she still liked hugging Dustin.  
+- Dustin was a little embarrassed because he wasn't used to it yet and refused to be hugged, which made Mr.K a bit sad.  
+- W said: "dont worry my love, you can still hug me, i like hugging a lot 🌝 and doing other stuffs."  
+- Dustin actually missed the hugs too; he was just a little confused. He was still a kid and learned to accept it again.
+- W was really enthusiastic when Mr.K turned into a woman.  
+- W thought: "damn my wife was so hot how can i thought of marry another one before, i was so dumb 🐒 look at her 😤"
+
+### Children, Tieflings & the Elven Banishment
+
+- \[stated\] Mr.K returned as male and raised Dustin for a few years until the next reburn, then as female had a lot of sex with W and three children in two years. First life had four children; mr.K learned birth control the hard way.  
+- \[stated\] Tieflings: 8 years into W's first life, mr.K burned half the tieflings during war (casualty of war) and moved them to another region (as mercy). Their king still holds a grudge but is now a frenemy who sometimes hangs out with mr.K like an old buddy.  
+- \[stated\] About 60 years, the elves, once on good terms, planned to use the phoenix's favor to destroy the tieflings and sideline humans. Mr.K banished them from the earthly environment from destroying the tieflings entirely. (Elves were banished from the earthly environment for nearly 1000 years until Dustin opened it for them.)  
+- \[stated\] At the time of the elven banishment, Mr.K was surprised he had enough power to command the environment to change as his will. No one saw it coming except the True Phoenix inside him, who went "ehehe deserves, I like this episode 🍿🐦‍🔥."
+
+### The Tiefling King & The Bird Village
+
+- In W's first life, during the war with the Tieflings, the Tiefling King was already old and couldn't afford to lose more people. So Mr.K let them move to the land near the bird village (where magical birds like owls live).  
+- The Tiefling King isn't immortal, but he has ancient magic to reincarnate with full memory and legacy to return as king (any Tiefling sub-species is fine).  
+- When Mr.K reborned as a baby without memory in the bird village, the young Tiefling King reincarnated there too. They met in the forest. The King remembered Mr.K burning his people, but child Mr.K didn't remember anything and thought they were friends.  
+- They fought. Even though the King was older, he still lost. Mr.K thought they were just having fun. From then on, they became childhood friends who compete in everything.  
+- Later, an elf girl was sent to the bird village for medicine study. The three of them became best friends and troublemakers.
+- The elf girl and the Tiefling King had already been in love for a while.
+- Mr.K was their biggest **wingwoman**, since she had been reborn as a girl.
+- The Tiefling King was unaffected by Mr.K’s female body because he still recognized her as the same person who had fought his people.
+- They often had “fun” fights and flight races. Their racing score was somewhat tied; the Tiefling King wasn’t losing to Mr.K every time.
+- They also often bathed together in the river.
+- Mr.K noticed that the Tiefling King treated the elf girl differently:
+
+  **Mr.K:** “Why are you treating me with *[the elf girl’s name]* so differently? I’m still a girl, you know 💃”
+  **Tiefling King:** “Like hell you are 🚶”
+
 ## C2 — Middle East Royalty (1400s)
  
 - After W's first life ended (old age), Mr.K was consumed by grief for 80+ years until Dustin found him and said something like "you know dad, maybe mother was already reincarnated somewhere." Mr.K went "oh shit you're right" and bursted out to find her.
@@ -778,6 +853,162 @@ ___
 
 - \[stated\] Some of Mr.K's children, including Dustin, were watching. When they heard Mr.K wouldn't go find their mother/father next life, they were a little worried, so they watched him from a distance and had Mr. Liu file a report for them. When they found out their dad still found their mother again, they said: "ah nothing to worry anymore, dismiss."
 
+### Kaili’s high-school life
+
+- Despite Mr.K being Western-coded and Kaili still looking visibly foreign, Kaili fits naturally into Chinese culture and the seishun setting.
+- He stays in the dorms with his friends and sneaks out of class to visit the net café.
+- He avoids discipline by pretending to be sad about not knowing his parents, claiming that he grew his hair long “to remember.” The hall-monitor teacher feels guilty and lets him go.
+- Probable addition: he sneaks out to buy canteen snacks, smuggles them back, and shares them with the whole class.
+- He seems to know the entire school, and nearly everyone feels like his friend despite his conspicuously foreign appearance.
+- He remembers people’s names even after exchanging only a few sentences with them.
+- He probably knew Weiling’s name before she approached him.
+- He is very tall, adding another advantage to his appearance and athletic presence.
+- Everyone wants him on their team for sports day—and practically every other team activity.
+- His popularity sparks competition between students:
+
+  **Girls:** “He’s handsome and funny. He should hang out with us more.”
+  **Boys:** “He’s our brother. Don’t steal him.”
+  **Kaili:** “I can hang out with everyone, but I belong to Weiling 😅”
+  **Weiling:** “He’s damn right 💁”
+
+- High-school Kaili is exceptionally cute: not necessarily conventionally baby-faced, but possessing a sunshine-babygirl aura that makes everyone adore him.
+- Although he lives in a score-focused environment, he doesn’t make academic rankings his priority.
+- **Probable addition:** Weiling finishes near the top of the gaokao.
+- Kaili takes care of Weiling while both prepare for the exam.
+- He buys her idol’s album for her, despite the irony of the idol’s resemblance to Mr.K.
+- Weiling has **not** fully recovered her memories before the gaokao, so she doesn’t yet understand the full irony.
+- Even other students’ parents know about Kaili; his popularity extends beyond the school itself.
+
+### School approval and Kaili’s orphan card
+
+- Although many Chinese high schools discourage or prohibit dating to protect academic performance, Kaili and Weiling were openly together.
+- The school and both families knew. Nobody seriously objected because Weiling kept Kaili in check and their academic performance remained strong.
+- Weiling’s large, influential family accepted the relationship, giving the school even less reason to intervene.
+- Kaili’s orphan background also made it difficult for teachers to tell him that he couldn’t be loved.
+- Kaili repeatedly uses the orphan card strategically, then returns home and lovingly hugs Mr.Liu as though he hasn’t been scheming.
+- Mr.Liu therefore has to raise an ancient, scheming menace who is also far too cute to discipline effectively.
+- University is less restrictive about dating.
+- Kaili somehow knows all the professors, including those who have never taught him.
+
+### How perceptive people read Kaili
+
+- In a social environment that values tact, perceptive people can recognize Kaili’s deeper qualities rather than seeing only his sunshine-babygirl behavior.
+- The wiser someone is, the more easily they can see that he possesses genuine depth but no malicious intent.
+- Weiling’s parents can tell what sort of person he is from their first meeting.
+- Kaili uses his own earned money to buy Weiling gifts.
+- If he wanted money, he could simply deploy 🥺 at Mr.Liu, who has no defense against it and would immediately crumble. Kaili generally doesn’t exploit this.
+- Weiling’s parents are affectionately scared of their own daughter because she can be unhinged despite her academic excellence.
+- Weiling also uses 🥺 on her parents. They recognize the manipulation immediately but still spoil her, alongside affectionate scolding.
+- Her parents worry that she may bully Kaili in their marriage, but she is their daughter, so they tactfully pretend not to know. 🙈
+
+### University, career, and luck
+
+- Weiling studies a literature-related major, following her family’s academic background.
+- Kaili chooses International Economics and Trade.
+- He secures an internship at a major company in his second or third year.
+- This happens partly through luck, although Kaili himself possesses the social and practical abilities to make use of the opportunity.
+- Kaili isn’t consciously controlling his luck. His subconscious—the will of the universe—paces events to resemble a normal, peaceful lifetime, but the result remains much luckier than an ordinary person’s life.
+- Kaili knows he is somewhat lucky but interprets it the way an ordinary human would.
+- As Weiling’s memories return, she begins recognizing that his pattern of good fortune is more suspicious than he realizes.
+- Weiling continues performing well in her major. Her family connections could secure her a position after graduation, but she intends to pursue further education.
+- A PhD might require her to leave Kaili temporarily.
+- By the time she applies for her PhD, Kaili has graduated and officially joined the company.
+- Their marriage may be delayed by these educational and career developments, but both families already know about the relationship and regard marriage as a matter of time.
+- Mr.Liu would be extremely proud of Kaili. 🦉
+
+### Net cafés and dorm life
+
+- Kaili plays many different games rather than having one definitive favorite.
+- Possible setting detail: his regular net café is shabby and not somewhere he would choose for a date with Weiling.
+- Weiling can nevertheless come to retrieve him; he immediately complies when she demands hand-holding.
+- His dorm friends may feel jealous, although it’s unclear whether they’re jealous of Kaili, Weiling, or both.
+- University doesn’t diminish his popularity—it escalates.
+- His time-management ability becomes absurd: he balances classes, Weiling, sports, clubs, dorm friends, and part-time work.
+- Probable additions: he still finds time for net-café trips, and his dorm friends elect him room leader because he is highly capable and frequently bails them out.
+
+### Weiling’s memories and their intimacy
+
+- Weiling fully recovers her memories while they are still at university.
+- The recovered history initially gives her anxiety and doubts, but she soon feels secure again because Kaili is so clearly in love with her.
+- They have sex during university. It is bold for their social context, but they are already certain about their future together.
+- Kaili makes very sure that Weiling doesn’t have to do anything she doesn’t want to do.
+- For Weiling, there is also an element of playful “revenge” against her past incarnations for their mistakes and missed opportunities—particularly the Rockstar Life.
+- Probable addition: while Kaili sleeps, she compares his face with the Mr.K she remembers from previous lives and perhaps nibbles him because she’s feeling feral. Kaili wakes with no idea what he did wrong.
+
+### Kaili and Weiling’s university relationship
+
+- Weiling initiated their first sexual encounter after recovering her memories. W has generally been the more lascivious partner.
+- Kaili was surprised because he had genuinely assumed they would wait until marriage, reflecting the culture they grew up in.
+- Weiling’s recovered memories intensified her desire. She remembered her attraction to Mr.K and wanted to experience intimacy with Kaili for herself rather than merely remembering previous versions of it.
+- Rockstar W wasting so much of her opportunity added to Weiling’s competitive determination not to repeat that mistake.
+- Weiling stopped restraining herself afterward. Kaili’s phoenix stamina was fine; his mind was merely overwhelmed by butterflies. Overall experience: 10/10.
+- When Kaili returned to the dorm, his friends immediately knew something new had happened without him saying anything. His blushing and loss of composure exposed him.
+- His dorm friends teased him further. Kaili’s blushing is exceptionally and visibly cute.
+- Weiling was even more smug than she had been about her exam results—bright enough to blind people.
+- Their obvious happiness and lovey-dovey behavior made much of the surrounding campus jealous.
+
+### PhD geography
+
+- Kaili and Weiling attend Peking University in Beijing for their undergraduate studies.
+- Their home village remains elsewhere in tea-growing country.
+- Weiling later attends Fudan University in Shanghai for her PhD.
+- This creates a genuine Beijing–Shanghai relocation while keeping visits possible.
+- Weiling’s parents buy her a house near her university so she has a suitable place to study.
+- Kaili remains in the dormitory because he enjoys dorm life; when he visits Weiling, he comes to her house.
+- With Weiling pursuing a PhD, housing is not a significant problem for the couple. Marriage timing is the larger issue.
+
+### Kaili’s early working life
+
+- Kaili’s major-company internship lasted less than a full year. After it ended, he continued doing part-time work for the company.
+- By graduation, he is already like an unofficial employee whom everyone knows.
+- His Western appearance and friendly, approachable face are useful to the company, particularly alongside his interpersonal abilities.
+- Numerous other companies review his profile and want to hire him.
+- His current employer therefore offers him a position before graduation:
+
+  Kaili: “But I’m not even graduated yet.”
+  Manager: “Just sign here, and we’ll work around it 💁”
+
+- His base salary is fairly average, but his commission is very high.
+- Probable addition: he uses his own money to refill the company snack cabinet.
+- His attractiveness, success, and approachability attract coworkers and others whose behavior may be less respectful than his school friends’.
+- Kaili consequently has to become more professionally mature because his usual shenanigans could be mistaken for flirting.
+
+### The coworker-and-rides incident
+
+- After a company party, a coworker asks Kaili to give her a ride home. He agrees because he is kind.
+- She asks a second time, and he agrees again.
+- Her behavior during these encounters becomes deliberately suggestive or manipulative.
+- By the third request, Kaili understands the pattern and refuses.
+- This is part of his learning that kindness and previous assistance do not create an ongoing obligation.
+
+### Weiling’s PhD life
+
+- Weiling becomes lonely after moving to Shanghai. She has left her family, friends, familiar environment, and boyfriend.
+- She occasionally doubts whether she made the correct choice, despite telling herself that doubt is for the weak.
+- Her new environment also lets her experience many things she couldn’t have accessed by staying home.
+- Other scholars appreciate her work, and she begins making a name for herself independently of her family and Kaili.
+- She has legitimate reasons to be proud of both her research and her academic reputation.
+
+### Kaili’s cooking
+
+- Kaili does not begin this life as an expert cook.
+- Mr.Liu cooked for him during childhood, so Kaili only occasionally prepared simple dishes.
+- Cooking was prohibited in the dormitory.
+- After moving out and renting his own place, Kaili develops his cooking further so he can bring food to Weiling, whom he suspects cannot cook and eats out too often.
+- He nevertheless retains some of Mr.K’s muscle memory, so he isn’t learning the fundamentals from zero.
+- The genuinely new area for him is Chinese cuisine: its dishes, ingredients, techniques, and the food Weiling enjoys in this lifetime.
+
+### Adult Kaili’s appearance and their domestic life
+
+- Kaili is tall and muscular from sports, with long, silky hair that has grown to his back.
+- He has a handsome Western face: masculine and striking, yet still cute because of his expressions and sunshine aura.
+- His physical endowment is also implied to be impressive in every respect. 🌝
+- His hair is even silkier than Weiling’s, prompting her to demand his routine.
+- Weiling tries styling his hair while Kaili sits patiently and massages her small feet.
+- Probable addition: he may quietly compose philosophical quotes during these peaceful domestic moments, think they’re rather good, and continue sitting there without announcing them.
+- Probable domestic rhythm: Kaili visits Weiling every other week, cooks for her, spends time with her, adores her, and gives her gifts and flowers.
+- Their relationship remains consistent with Mr.K’s established pattern of love: attention, care, service, patience, and making W feel cherished in ordinary life.
+
 # Meta / Author Notes
 
 - \[stated\] Meo likes calling him "mr." because it sounds funnier when he's female.  
@@ -793,5 +1024,4 @@ ___
 - Over time merged into one, more feminine in Chinese culture.  
 - Truth is always two different kinds.  
 - Mr.K's genderfluid was a plot device first; mythology supports it coincidentally. Many other Asian countries have same phoenix definition.
-
 
